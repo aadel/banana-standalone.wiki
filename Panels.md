@@ -1,7 +1,7 @@
 * Bar
 * Better map
 * Column
-* Doc viewer
+* Document viewer
 * Facet
 * Filtering
 * Force
